@@ -18,6 +18,11 @@ public class Block : MonoBehaviour
 
     void OnCollisionEnter(Collision collision)
     {
+        string layerName = LayerMask.LayerToName(collision.gameObject.layer);
+        if (layerName != "Ball")
+        {
+            return;
+        }
         GameObject textui = GameObject.Find("Score");
         int score = int.Parse(textui.GetComponent<TextMeshProUGUI>().text);
         score += 100;
