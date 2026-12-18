@@ -125,3 +125,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8638d21292705d446aaf54f6dd11b061, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Block
+  explosion: {fileID: 2607597316135715841, guid: 67d7e997d73bb9845a5e90bd2bfd7b97, type: 3}
